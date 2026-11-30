@@ -1,0 +1,17 @@
+<form action="#" method="get"> 
+<p><label>Choose your favorite colors:</label> 
+<select name="colors" multiple="multiple" size="2"> 
+   <option>Red</option> 
+   <option>Blue</option> 
+   <option>Green</option> 
+   <option>Yellow</option> 
+</select> 
+</p>
+<label>Taco Choices:</label> 
+<select name="tacomenu" id="tacomenu"> 
+   <option value="SuperChicken">Chicken</option> 
+   <option value="Baja">Fish</option> 
+   <option value="TastyPig">Carnitas</option> 
+</select> 
+</p> 
+</form>

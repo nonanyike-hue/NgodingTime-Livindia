@@ -1,0 +1,27 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"> 
+<title>Improper Overrides</title> 
+<style type="text/css" media="all"> 
+ b {font-style: italic; font-weight: normal;} 
+ i {font-style: normal; font-weight: bold;} 
+</style> 
+</head> 
+<body> 
+<p>I am a <b>bold tag</b> and I am an <i>italic tag</i>.</p> 
+</body> 
+</html>
+<style type="text/css" media="all"> 
+  em {font-style: normal; font-weight: bold;} 
+</style> 
+</head> 
+<body> 
+<p>I am <b>emphasized</b> does it matter how? </p>
+In theory, setting logical tags to render any way the developer wants will not cause as 
+much confusion for later viewers of the markup. Of course, this assumes that readers don’t 
+apply predefined physical thinking to logical markup, so
+<style type="text/css" media="all"> 
+  h1 {font-size: xx-small;} 
+  h6 {font-size: xx-large;} 
+</style>
